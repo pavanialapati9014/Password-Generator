@@ -2,7 +2,7 @@
 
 ## Description
 
-A Python application that generates strong and secure passwords based on user preferences.
+A Python application that generates strong and secure passwords based on user preferences. 
 
 ## Features
 
